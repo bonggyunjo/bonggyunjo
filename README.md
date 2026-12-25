@@ -63,10 +63,4 @@
 
 ---
 
-### 활동 그래프
-<div align="center">
-  <p><b>최근 개발 활동 그래프</b></p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bonggyunjo&theme=tokyonight&hide_border=true&area=true" width="100%" />
-</div>
-
 </div>
